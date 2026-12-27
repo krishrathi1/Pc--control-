@@ -1,0 +1,12 @@
+# Exclude non-code directories and leftover docs/assets
+screen-relay/
+screen-relay-work/
+revrag/docs/
+revrag/site/
+revrag/.github/
+revrag/.screen-relay-e2e-*.png
+revrag/CHANGELOG.md
+revrag/CODE_OF_CONDUCT.md
+revrag/CONTRIBUTING.md
+revrag/SECURITY.md
+revrag/SUPPORT.md
